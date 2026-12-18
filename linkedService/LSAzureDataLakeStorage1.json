@@ -1,0 +1,10 @@
+{
+	"name": "LSAzureDataLakeStorage1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://adlsahsan.dfs.core.windows.net/"
+		}
+	}
+}
