@@ -1,0 +1,16 @@
+{
+	"name": "adf-ahsan",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "8e0c7a50-ac20-48c1-b7eb-704ccce63971",
+		"tenantId": "988dafe6-99ca-4863-9a5a-0ca34c6ae386"
+	}
+}
